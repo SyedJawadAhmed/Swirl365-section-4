@@ -3,7 +3,7 @@ import "./App.css";
 
 function App() {
   return (
-    <div className="tech-wrapper">
+    <section className="tech-wrapper">
       <div className="tech-container">
         <h2 className="heading">
           <span className="highlight">Innovative Technologies</span> for <br />
@@ -57,7 +57,7 @@ function App() {
           </ul>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 
